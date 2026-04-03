@@ -1,5 +1,5 @@
 import { emitter } from "./event-emitter.js";
-import { DataService } from "./data-service.js";
+import { DataService } from "../data-service.js";
 
 const state = {
   count: 0,
