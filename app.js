@@ -47,11 +47,10 @@ function renderDisplay() {
 // Update the render() function so that all individual
 // component's render function is called
 function render() {
-  renderList();
-  //  _______________
-  //  _______________
+  renderList();        // updates log
+  renderProgress();    // updates progress bar
+  renderDisplay();     // updates badge
 }
-
 emitter.on("count:changed", (count) => {
   state.count = count;
   render();
