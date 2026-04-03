@@ -23,10 +23,14 @@ function renderList() {
 
 function renderProgress() {
   // target the progress-fill class
-  // be sure to check for errors
-  // Your code here
+  const progress = document.querySelector("#progress-fill");
 
-  // This code chages the progress bar. Nothing to do here
+  // be sure to check for errors
+  if (!progress) {
+    return;
+  }
+
+  // This code changes the progress bar
   progress.style.width = `${state.count}%`;
 }
 
