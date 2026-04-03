@@ -7,13 +7,17 @@ const state = {
 
 function renderList() {
   // target the log-list class
+  const log = document.querySelector("#log-list");
+
   // be sure to check for errors
-  // Your code here
+  if (!log) {
+    return;
+  }
 
   // This code add a new entry to the log card
   // use the <li> tag
   if (state.count >= 1) {
-    log.innerHTML += ____________________________;
+    log.innerHTML += `<li>Count changed to ${state.count}</li>`;
   }
 }
 
